@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T12:59:46Z",
+  "updated_at": "2026-12-20T13:05:37Z",
   "source_count": 19,
   "item_count": 100,
   "category_labels": {
@@ -12,6 +12,84 @@
     "general": "Inspiration"
   },
   "items": [
+    {
+      "id": "282e23493f",
+      "title": "Free Blender Modeling Coach adds English lessons and in-viewport feedback",
+      "summary_original": "Modeling Coach offers free Blender lessons for beginners, with feedback on the models they actually make. The open-source extension checks your mesh against each lesson’s requirements and gives specific corrections and hints inside Blender. It uses rule-based checks, not AI. Source",
+      "image": "https://images.unsplash.com/photo-1617791160536-598cf32026fb?w=600&q=80",
+      "url": "https://www.blendernation.com/2026/12/20/free-blender-modeling-coach-adds-english-lessons-and-in-viewport-feedback/",
+      "source": "BlenderNation",
+      "category": "visual",
+      "published_raw": "Sun, 20 Dec 2026 08:00:00 +0000",
+      "title_de": "Der kostenlose Blender Modeling Coach bietet Englischunterricht und Feedback im Viewport",
+      "summary_de": "Modeling Coach bietet kostenlose Blender-Lektionen für Anfänger mit Feedback zu den Modellen, die sie tatsächlich herstellen. Die Open-Source-Erweiterung prüft Ihr Mesh anhand der Anforderungen jeder Lektion und gibt in Blender spezifische Korrekturen und Hinweise. Es verwendet regelbasierte Prüfungen, keine KI. Quelle",
+      "full_content_de": "Modeling Coach bietet kostenlose Blender-Lektionen für Anfänger mit Feedback zu den Modellen, die sie tatsächlich herstellen. Die Open-Source-Erweiterung prüft Ihr Mesh anhand der Anforderungen jeder Lektion und gibt in Blender spezifische Korrekturen und Hinweise. Es verwendet regelbasierte Prüfungen, keine KI. Quelle"
+    },
+    {
+      "id": "887cc7c548",
+      "title": "Blender 5.2.6 LTS and 4.5.18 LTS released",
+      "summary_original": "The Blender Foundation released Blender 5.2.6 LTS and Blender 4.5.18 LTS. Both are maintenance updates with bug fixes only. Source",
+      "image": "https://images.unsplash.com/photo-1617791160536-598cf32026fb?w=600&q=80",
+      "url": "https://www.blendernation.com/2026/12/19/blender-5-2-6-lts-and-4-5-18-lts-released/",
+      "source": "BlenderNation",
+      "category": "visual",
+      "published_raw": "Sat, 19 Dec 2026 20:00:00 +0000",
+      "title_de": "Blender 5.2.6 LTS und 4.5.18 LTS veröffentlicht",
+      "summary_de": "Die Blender Foundation hat Blender 5.2.6 LTS und Blender 4.5.18 LTS veröffentlicht. Bei beiden handelt es sich ausschließlich um Wartungsupdates mit Fehlerbehebungen. Quelle",
+      "full_content_de": "Die Blender Foundation hat Blender 5.2.6 LTS und Blender 4.5.18 LTS veröffentlicht. Bei beiden handelt es sich ausschließlich um Wartungsupdates mit Fehlerbehebungen. Quelle"
+    },
+    {
+      "id": "93785c0012",
+      "title": "Jet Engine Test – Made in Blender",
+      "summary_original": "DemNikoArt made a short animation of a jet engine test to see if his new jet engine rig holds up in a real animation scenario. A breakdown video shows how it came together in Blender and DaVinci Resolve, from procedural jet fire and particle simulations to camera shake, sound design and compositing, and a separate tutorial covers rigging the flexible jet nozzle. Source",
+      "image": "https://images.unsplash.com/photo-1617791160536-598cf32026fb?w=600&q=80",
+      "url": "https://www.blendernation.com/2026/12/19/jet-engine-test-made-in-blender/",
+      "source": "BlenderNation",
+      "category": "visual",
+      "published_raw": "Sat, 19 Dec 2026 16:00:00 +0000",
+      "title_de": "Düsentriebwerkstest – Hergestellt in Blender",
+      "summary_de": "DemNikoArt hat eine kurze Animation eines Triebwerkstests erstellt, um zu sehen, ob seine neue Triebwerksanlage in einem realen Animationsszenario standhält. Ein Aufschlüsselungsvideo zeigt, wie alles in Blender und DaVinci Resolve zusammenkam, von prozeduralen Jet-Feuer- und Partikelsimulationen bis hin zu Kameraverwacklungen, Sounddesign und Compositing, und ein separates Tutorial behandelt die Montage der flexiblen Jet-Düse. Quelle",
+      "full_content_de": "DemNikoArt hat eine kurze Animation eines Triebwerkstests erstellt, um zu sehen, ob seine neue Triebwerksanlage in einem realen Animationsszenario standhält. Ein Aufschlüsselungsvideo zeigt, wie alles in Blender und DaVinci Resolve zusammenkam, von prozeduralen Jet-Feuer- und Partikelsimulationen bis hin zu Kameraverwacklungen, Sounddesign und Compositing, und ein separates Tutorial behandelt die Montage der flexiblen Jet-Düse. Quelle"
+    },
+    {
+      "id": "6897918267",
+      "title": "Nike’s new air sole technology can mix soft and firm cushioning",
+      "summary_original": "In 2024, Nike announced its Air Max 1000 that were manufactured using a 3D-printing process resulting in a shoe that had a uniform silhouette but varying areas of support and flexibility throughout. The company is now doing something similar with its iconic air-filled soles using its new Tuned Air technology . While previously the level of cushioning in Nike Air shoes was uniform across the entire sole, a new manufacturing process can produce multiple air pockets with varying levels of cushioning and stability. Nike has been putting air pockets into its shoes for nearly 50 years as a way to increase comfort and cushioning while making them l … Read the full story at The Verge.",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/nike1.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "url": "https://www.theverge.com/tech/1035911/nike-shoes-tuned-air-sole-printing-variable-cushioning",
+      "source": "The Verge Design",
+      "category": "ai",
+      "published_raw": "2026-11-17T16:38:08-05:00",
+      "title_de": "Die neue Air-Sole-Technologie von Nike kann weiche und feste Dämpfung kombinieren",
+      "summary_de": "Im Jahr 2024 kündigte Nike seinen Air Max 1000 an, der im 3D-Druckverfahren hergestellt wurde. Das Ergebnis war ein Schuh mit einer einheitlichen Silhouette, aber durchgehend unterschiedlichen Stütz- und Flexibilitätsbereichen. Ähnliches macht das Unternehmen nun mit seinen ikonischen luftgefüllten Sohlen und nutzt dabei die neue Tuned Air-Technologie. Während zuvor der Grad der Dämpfung bei Nike Air-Schuhen über die gesamte Sohle einheitlich war, können durch ein neues Herstellungsverfahren mehrere Lufttaschen mit unterschiedlichem Grad an Dämpfung und Stabilität entstehen. Nike baut seit fast 50 Jahren Lufttaschen in seine Schuhe ein, um den Komfort und die Dämpfung zu erhöhen und sie gleichzeitig l … Lesen Sie die ganze Geschichte bei The Verge.",
+      "full_content_de": "Im Jahr 2024 kündigte Nike seinen Air Max 1000 an, der im 3D-Druckverfahren hergestellt wurde. Das Ergebnis war ein Schuh mit einer einheitlichen Silhouette, aber durchgehend unterschiedlichen Stütz- und Flexibilitätsbereichen. Ähnliches macht das Unternehmen nun mit seinen ikonischen luftgefüllten Sohlen und nutzt dabei die neue Tuned Air-Technologie. Während zuvor der Grad der Dämpfung bei Nike Air-Schuhen über die gesamte Sohle einheitlich war, können durch ein neues Herstellungsverfahren mehrere Lufttaschen mit unterschiedlichem Grad an Dämpfung und Stabilität entstehen. Nike baut seit fast 50 Jahren Lufttaschen in seine Schuhe ein, um den Komfort und die Dämpfung zu erhöhen und sie gleichzeitig l … Lesen Sie die ganze Geschichte bei The Verge."
+    },
+    {
+      "id": "34d9d7bf6f",
+      "title": "The rules we cite but never read",
+      "summary_original": "Seven items, three clicks, and a 1948 fruit fly experiment: what happens when design rules get cited but never checked. Continue reading on UX Collective »",
+      "image": "https://cdn-images-1.medium.com/max/800/0*Bcjpu6Sx6NVRFv2N.jpg",
+      "url": "https://uxdesign.cc/the-rules-we-cite-but-never-read-7e779d9e3801?source=rss----138adf9c44c---4",
+      "source": "UX Collective",
+      "category": "ui",
+      "published_raw": "Sun, 20 Dec 2026 10:44:24 GMT",
+      "title_de": "Die Regeln zitieren wir, lesen sie aber nie",
+      "summary_de": "Sieben Elemente, drei Klicks und ein Fruchtfliegenexperiment von 1948: Was passiert, wenn Designregeln zitiert, aber nie überprüft werden? Lesen Sie weiter auf UX Collective »",
+      "full_content_de": "Sieben Elemente, drei Klicks und ein Fruchtfliegenexperiment von 1948: Was passiert, wenn Designregeln zitiert, aber nie überprüft werden? Lesen Sie weiter auf UX Collective »"
+    },
+    {
+      "id": "36b5df72a0",
+      "title": "two corner-hinged doors shift configuration of brushed-aluminum and steel cabinet",
+      "summary_original": "Georgi Djongarski designs d=I aluminium and steel cabinet Designed by Georgi Djongarski, d=I is a cabinet constructed from brushed aluminum sheet and a polished stainless- steel back panel. A stainless-steel tubular frame supports these surfaces and defines the overall structure. all images © Georgi Djongarski CORNER-PIVOTING DOORS ON A DUAL-PURPOSE TUBULAR FRAME Its two doors meet at their corners and pivot around a shared axis, sliding along the tubular frame as it doubles as a rail system. This mechanism, designed by Georgi Djongarski , allows either the horizontal or vertical compartment to be closed, altering the cabinet's configuration and functional arrangement. d=I is a cabinet by Georgi Djongarski crafted from aluminum and stainless steel brushed aluminum sheet forms the two movab",
+      "image": "https://www.designboom.com/wp-content/uploads/2026/12/georgi-djongarski-d-i-cabinet-aluminum-steel-designboom-700-500x400-22b08q85r553.jpg",
+      "url": "https://www.designboom.com/design/two-corner-hinged-doors-configuration-brushed-aluminum-steel-cabinet-d-i-georgi-djongarski/",
+      "source": "Designboom",
+      "category": "general",
+      "published_raw": "Sun, 20 Dec 2026 06:45:10 +0000",
+      "title_de": "Zwei Eckscharniertüren verschieben die Konfiguration des Gehäuses aus gebürstetem Aluminium und Stahl",
+      "summary_de": "Georgi Djongarski entwirft einen d=I-Schrank aus Aluminium und Stahl. Der von Georgi Djongarski entworfene d=I ist ein Schrank aus gebürstetem Aluminiumblech und einer Rückwand aus poliertem Edelstahl. Ein Rohrrahmen aus Edelstahl trägt diese Flächen und definiert die Gesamtstruktur. alle Bilder © Georgi Djongarski ECKSCHWENK-TÜREN AUF EINEM ROHRRAHMEN MIT DOPPELFUNKTION Die beiden Türen treffen an ihren Ecken aufeinander und drehen sich um eine gemeinsame Achse, wobei sie entlang des Rohrrahmens gleiten, der gleichzeitig als Schienensystem dient. Dieser von Georgi Djongarski entworfene Mechanismus ermöglicht das Schließen des horizontalen oder vertikalen Fachs und verändert so die Konfiguration und funktionale Anordnung des Schranks. d=I ist ein Schrank von Georgi Djongarski, gefertigt aus Aluminium und gebürstetem Edelstahlblech, das die beiden beweglichen Elemente bildet",
+      "full_content_de": "Georgi Djongarski entwirft einen d=I-Schrank aus Aluminium und Stahl. Der von Georgi Djongarski entworfene d=I ist ein Schrank aus gebürstetem Aluminiumblech und einer Rückwand aus poliertem Edelstahl. Ein Rohrrahmen aus Edelstahl trägt diese Flächen und definiert die Gesamtstruktur. alle Bilder © Georgi Djongarski ECKSCHWENK-TÜREN AUF EINEM ROHRRAHMEN MIT DOPPELFUNKTION Die beiden Türen treffen an ihren Ecken aufeinander und drehen sich um eine gemeinsame Achse, wobei sie entlang des Rohrrahmens gleiten, der gleichzeitig als Schienensystem dient. Dieser von Georgi Djongarski entworfene Mechanismus ermöglicht das Schließen des horizontalen oder vertikalen Fachs und verändert so die Konfiguration und funktionale Anordnung des Schranks. d=I ist ein Schrank von Georgi Djongarski, gefertigt aus Aluminium und gebürstetem Edelstahlblech, das die beiden beweglichen Elemente bildet"
+    },
     {
       "id": "add6f549d1",
       "title": "Customised Blender Workflow for Game Assets at Arrowhead",
@@ -1233,84 +1311,6 @@
       "title_de": "Branding: Die Markenidentität des Social Hub im Handbuch",
       "summary_de": "",
       "full_content_de": ""
-    },
-    {
-      "id": "d707ab07c9",
-      "title": "Erfolgsfaktor Aura",
-      "summary_original": "Etablierte Marken oder Challenger Brands, Lifestyle-Produkte oder Konsumgüter: Aura können sie alle aufbauen! Und als emotionalen Faktor in der Zielgruppenansprache einsetzen. Unsere Welt wird immer lauter. Und Kommunikation immer schneller: KI-Tools, virtuelle Agenten und automatisierte Workflows erhöhen die Frequenz der Inhalte, mit denen Marken ihre Zielgruppen beschallen – aber nicht deren Relevanz. Denn Perfektion per Prompt berührt Menschen in den seltensten Fällen emotional. Genau das ist jedoch heute wichtiger denn je: Nur Marken, denen es gelingt, echte Gefühle auszulösen, dringen durch . Sie werden relevant für Menschen, gewinnen einen Platz in deren Leben, werden seltener in Frage gestellt. Denn wer Teil von Alltagsgewohnheiten ist, entzieht sich der rationalen Vergleichbarkeit ",
-      "image": "https://page-online.de/app/uploads/2026/11/PeterSchmidtGroup_Aura_3zu2.jpg",
-      "url": "https://page-online.de/kreation/erfolgsfaktor-aura/",
-      "source": "PAGE Online",
-      "category": "general",
-      "published_raw": "Tue, 15 Dec 2026 06:40:08 +0000",
-      "title_de": "Erfolgsfaktor Aura",
-      "summary_de": "Etablierte Marken oder Challenger Brands, Lifestyle-Produkte oder Konsumgüter: Aura können sie alle aufbauen! Und als emotionalen Faktor in der Zielgruppenansprache einsetzen. Unsere Welt wird immer lauter. Und Kommunikation immer schneller: KI-Tools, virtuelle Agenten und automatisierte Workflows erhöhen die Frequenz der Inhalte, mit denen Marken ihre Zielgruppen beschallen – aber nicht deren Relevanz. Denn Perfektion per Prompt berührt Menschen in den seltensten Fällen emotional. Genau das ist jedoch heute wichtiger denn je: Nur Marken, denen es gelingt, echte Gefühle auszulösen, dringen durch . Sie werden relevant für Menschen, gewinnen einen Platz in deren Leben, werden seltener in Frage gestellt. Denn wer Teil von Alltagsgewohnheiten ist, entzieht sich der rationalen Vergleichbarkeit ",
-      "full_content_de": "Etablierte Marken oder Challenger Brands, Lifestyle-Produkte oder Konsumgüter: Aura können sie alle aufbauen! Und als emotionalen Faktor in der Zielgruppenansprache einsetzen. Unsere Welt wird immer lauter. Und Kommunikation immer schneller: KI-Tools, virtuelle Agenten und automatisierte Workflows erhöhen die Frequenz der Inhalte, mit denen Marken ihre Zielgruppen beschallen – aber nicht deren Relevanz. Denn Perfektion per Prompt berührt Menschen in den seltensten Fällen emotional. Genau das ist jedoch heute wichtiger denn je: Nur Marken, denen es gelingt, echte Gefühle auszulösen, dringen durch . Sie werden relevant für Menschen, gewinnen einen Platz in deren Leben, werden seltener in Frage gestellt. Denn wer Teil von Alltagsgewohnheiten ist, entzieht sich der rationalen Vergleichbarkeit "
-    },
-    {
-      "id": "afa18c41dc",
-      "title": "Kreativität ist mehr als ein Prompt",
-      "summary_original": "Adobe begleitet die Kreativbranche seit Jahrzehnten. Gerade im KI-Zeitalter wird deutlich: Nicht Technologie allein macht den Unterschied, sondern die Fähigkeit, aus Ideen Bedeutung zu schaffen. Bild: Adobe Vierzig Jahre PAGE bedeuten auch vierzig Jahre Diskurs über Gestaltung, Kreativität und Wandel . Genau deshalb gratulieren wir PAGE nicht nur zu einem Jubiläum, sondern zu einer starken journalistischen Leistung, die die Kreativbranche bis heute prägt. PAGE hat kreative Entwicklungen nie nur dokumentiert. Das Magazin hat sie eingeordnet, hinterfragt und in einen größeren Zusammenhang gestellt. Gerade heute ist das wichtiger denn je. Die Branche erlebt einen technologischen Wendepunkt. KI verändert Prozesse, Werkzeuge und Erwartungen. Viele Kreative erleben diese Entwicklung mit Neugier,",
-      "image": "https://page-online.de/app/uploads/2026/06/Header-01.jpg",
-      "url": "https://page-online.de/page-40/kreativitaet-ist-mehr-als-ein-prompt/",
-      "source": "PAGE Online",
-      "category": "general",
-      "published_raw": "Tue, 15 Dec 2026 06:25:59 +0000",
-      "title_de": "Kreativität ist mehr als ein Prompt",
-      "summary_de": "Adobe begleitet die Kreativbranche seit Jahrzehnten. Gerade im KI-Zeitalter wird deutlich: Nicht Technologie allein macht den Unterschied, sondern die Fähigkeit, aus Ideen Bedeutung zu schaffen. Bild: Adobe Vierzig Jahre PAGE bedeuten auch vierzig Jahre Diskurs über Gestaltung, Kreativität und Wandel . Genau deshalb gratulieren wir PAGE nicht nur zu einem Jubiläum, sondern zu einer starken journalistischen Leistung, die die Kreativbranche bis heute prägt. PAGE hat kreative Entwicklungen nie nur dokumentiert. Das Magazin hat sie eingeordnet, hinterfragt und in einen größeren Zusammenhang gestellt. Gerade heute ist das wichtiger denn je. Die Branche erlebt einen technologischen Wendepunkt. KI verändert Prozesse, Werkzeuge und Erwartungen. Viele Kreative erleben diese Entwicklung mit Neugier,",
-      "full_content_de": "Adobe begleitet die Kreativbranche seit Jahrzehnten. Gerade im KI-Zeitalter wird deutlich: Nicht Technologie allein macht den Unterschied, sondern die Fähigkeit, aus Ideen Bedeutung zu schaffen. Bild: Adobe Vierzig Jahre PAGE bedeuten auch vierzig Jahre Diskurs über Gestaltung, Kreativität und Wandel . Genau deshalb gratulieren wir PAGE nicht nur zu einem Jubiläum, sondern zu einer starken journalistischen Leistung, die die Kreativbranche bis heute prägt. PAGE hat kreative Entwicklungen nie nur dokumentiert. Das Magazin hat sie eingeordnet, hinterfragt und in einen größeren Zusammenhang gestellt. Gerade heute ist das wichtiger denn je. Die Branche erlebt einen technologischen Wendepunkt. KI verändert Prozesse, Werkzeuge und Erwartungen. Viele Kreative erleben diese Entwicklung mit Neugier,"
-    },
-    {
-      "id": "5b8352d4de",
-      "title": "Pen",
-      "summary_original": "Pen turns a pause into a mark. Inspired by the small accumulations of ink left when a pen pauses on paper, it turns these human moments of hesitation, correction, and decision into visible features of the letterform. What would normally be treated as an error becomes part of the design. Pen’s roots lie in standardised lettering systems that accompanied industrialisation, when technical lettering became increasingly regulated and executed through mechanical and digital systems such as plotters and printers. Based on the tradition of round-pen lettering, Pen follows a monoline skeleton without stroke contrast or optical correction, drawing its underlying forms from neo-grotesque models. The defining feature is a system of ink squashes, ranging from restrained marks in Pen to more pronounced ",
-      "image": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80",
-      "url": "https://www.slanted.de/pen-2/",
-      "source": "Slanted",
-      "category": "general",
-      "published_raw": "Tue, 15 Dec 2026 10:00:18 +0000",
-      "title_de": "Pen",
-      "summary_de": "Pen turns a pause into a mark. Inspired by the small accumulations of ink left when a pen pauses on paper, it turns these human moments of hesitation, correction, and decision into visible features of the letterform. What would normally be treated as an error becomes part of the design. Pen’s roots lie in standardised lettering systems that accompanied industrialisation, when technical lettering became increasingly regulated and executed through mechanical and digital systems such as plotters and printers. Based on the tradition of round-pen lettering, Pen follows a monoline skeleton without stroke contrast or optical correction, drawing its underlying forms from neo-grotesque models. The defining feature is a system of ink squashes, ranging from restrained marks in Pen to more pronounced ",
-      "full_content_de": "Pen turns a pause into a mark. Inspired by the small accumulations of ink left when a pen pauses on paper, it turns these human moments of hesitation, correction, and decision into visible features of the letterform. What would normally be treated as an error becomes part of the design. Pen’s roots lie in standardised lettering systems that accompanied industrialisation, when technical lettering became increasingly regulated and executed through mechanical and digital systems such as plotters and printers. Based on the tradition of round-pen lettering, Pen follows a monoline skeleton without stroke contrast or optical correction, drawing its underlying forms from neo-grotesque models. The defining feature is a system of ink squashes, ranging from restrained marks in Pen to more pronounced "
-    },
-    {
-      "id": "a1f5d100c3",
-      "title": "1984 London | Humanity in War",
-      "summary_original": "",
-      "image": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/1984-london-icrc-humanity-in-war-16.jpg?fit=700%2C391&quality=89&ssl=1",
-      "url": "https://motionographer.com/quickie/1984-london-humanity-in-war/",
-      "source": "Motionographer",
-      "category": "motion",
-      "published_raw": "Mon, 14 Dec 2026 14:39:18 +0000",
-      "title_de": "1984 London | Menschheit im Krieg",
-      "summary_de": "",
-      "full_content_de": ""
-    },
-    {
-      "id": "233658e760",
-      "title": "Pentera Calls on AI Filmmakers to Make Its Big Game Sunday Spot",
-      "summary_original": "",
-      "image": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/pentera-big-game-ad-challenge.jpg?fit=700%2C366&quality=89&ssl=1",
-      "url": "https://motionographer.com/news/pentera-big-game-ad-challenge-ai-filmmakers/",
-      "source": "Motionographer",
-      "category": "motion",
-      "published_raw": "Mon, 14 Dec 2026 13:29:46 +0000",
-      "title_de": "Pentera fordert KI-Filmemacher auf, seinen Big-Game-Sonntagsspot zu drehen",
-      "summary_de": "",
-      "full_content_de": ""
-    },
-    {
-      "id": "9d596b8f6c",
-      "title": "Behind the Scenes: The World Behind the GPU",
-      "summary_original": "Sysina built a miniature forest village around their own graphics card, with six small guardians watching over it. Here is how The World Behind the GPU came together. Introduction Hi everyone! I'm Sysina, a self-taught 3D artist based in Slovakia, Europe, mainly focusing on cozy environments, miniature worlds, and visual storytelling. I started learning Blender [...] Source",
-      "image": "https://images.unsplash.com/photo-1617791160536-598cf32026fb?w=600&q=80",
-      "url": "https://www.blendernation.com/2026/12/14/behind-the-scenes-the-world-behind-the-gpu/",
-      "source": "BlenderNation",
-      "category": "visual",
-      "published_raw": "Mon, 14 Dec 2026 16:00:22 +0000",
-      "title_de": "Hinter den Kulissen: Die Welt hinter der GPU",
-      "summary_de": "Sysina baute rund um ihre eigene Grafikkarte ein Miniatur-Walddorf, über das sechs kleine Wächter wachten. So entstand die Welt hinter der GPU. Einleitung Hallo zusammen! Ich bin Sysina, eine autodidaktische 3D-Künstlerin mit Sitz in der Slowakei, Europa, die sich hauptsächlich auf gemütliche Umgebungen, Miniaturwelten und visuelles Geschichtenerzählen konzentriert. Ich habe angefangen, Blender [...] Source zu lernen",
-      "full_content_de": "Sysina baute rund um ihre eigene Grafikkarte ein Miniatur-Walddorf, über das sechs kleine Wächter wachten. So entstand die Welt hinter der GPU. Einleitung Hallo zusammen! Ich bin Sysina, eine autodidaktische 3D-Künstlerin mit Sitz in der Slowakei, Europa, die sich hauptsächlich auf gemütliche Umgebungen, Miniaturwelten und visuelles Geschichtenerzählen konzentriert. Ich habe angefangen, Blender [...] Source zu lernen"
     }
   ]
 }
